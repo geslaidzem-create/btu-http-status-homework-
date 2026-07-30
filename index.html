@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>HTTP Status Code</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        .status-code{
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+            margin-bottom: 25px;
+            padding: 20px;
+            border-radius: 10px;
+        }
+        .status-code img {
+            max-width: 250px;
+            width: 150%;
+            height: 150px;
+            object-fit: cover;
+            border-radius: 6px;
+            margin-left: 20px;
+        }
+        #status200{
+            background-color: green;
+            color: white;
+        }
+        #status404{
+            background-color: orange;
+            color: white;
+        }
+        #status500{
+            background-color: red;color: white;
+        }
+    </style>
+    <h1>HTTP Status Codes</h1>
+    <p>	HTTP (Hypertext Transfer Protocol) არის ჰიპერტექსტის გადაცემის პროტოკოლი, რომელიც გამოიყენება ბრაუზერსა  და სერვერს შორის მონაცემების გასაცვლელად. </p>
+    <p> HTTP სტატუს კოდი მოთხოვნის შესაბამისად გვიბრუნებს პასუხს.</p>
+    <p> HTTP სტატუს კოდი გვეხმარება საჭირო ინფორმაციის მოძიებაში.</p>
+    <div class="status-code" id="status200">
+        <h2>200 OK</h2>
+        <p>The request was successful.</p>
+        <a href="https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Status/200">More information about 200 OK</a>
+    
+        <img src="images/http-status-code-200.jpg" alt="200 ok" width="400" height="200"></div>
+    </div>
+    <div class="status-code" id="status404">
+        <h2>404 Not Found</h2>
+        <p>The requested resource was not found.</p>
+        <a href="https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Status/404">More information about 404 Not Found</a>
+        <img src="images/images.jpg" alt="404 Not Found" width="400" height="200">
+    </div>
+    <div class="status-code" id="status500">
+        <h2>500 Internal Server Error</h2>
+        <p>The server encountered an error.</p>
+        <a href="https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Status/500">More information about 500 Internal Server Error</a>
+        <img src="images/images.jpg500.jpg" alt="500 Internal Server Error" width="400" height="200">
+    </div>
+   
+</head>
+<body>
+</body>
+</html
